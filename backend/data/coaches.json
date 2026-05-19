@@ -1,0 +1,142 @@
+[
+  {
+    "coachId": "pep",
+    "name": "Pep Guardiola",
+    "preferredFormations": ["4-3-3", "3-2-4-1", "3-4-3"],
+    "tacticalStyle": "Positional possession with high buildup security and coordinated pressing.",
+    "requiredTraits": {
+      "pressing": 82,
+      "possession": 92,
+      "verticality": 68,
+      "defensiveLineHeight": 78,
+      "widePlay": 72,
+      "buildUpPlay": 94,
+      "counterAttack": 45,
+      "defensiveCompactness": 70
+    },
+    "preferredArchetypes": [
+      "Deep-Lying Distributor",
+      "Inverted Playmaker",
+      "Ball-Playing Defender",
+      "Hybrid Fullback",
+      "High-Volume Creator"
+    ],
+    "riskFactors": ["Slow buildup pivots", "Vulnerable in transition if pressed high"]
+  },
+  {
+    "coachId": "klopp",
+    "name": "Jürgen Klopp",
+    "preferredFormations": ["4-3-3", "4-2-3-1"],
+    "tacticalStyle": " gegenpressing with vertical transitions and intense wide rotations.",
+    "requiredTraits": {
+      "pressing": 90,
+      "possession": 62,
+      "verticality": 88,
+      "defensiveLineHeight": 72,
+      "widePlay": 78,
+      "buildUpPlay": 58,
+      "counterAttack": 85,
+      "defensiveCompactness": 80
+    },
+    "preferredArchetypes": [
+      "Pressing Forward",
+      "Defensive Ball-Winner",
+      "Touchline Winger",
+      "Progressive Ball Carrier"
+    ],
+    "riskFactors": ["Fatigue from sustained press", "Space behind fullbacks"]
+  },
+  {
+    "coachId": "arteta",
+    "name": "Mikel Arteta",
+    "preferredFormations": ["4-3-3", "4-2-3-1", "3-4-3"],
+    "tacticalStyle": "Structured possession, aggressive rest-defence pressing, hybrid fullbacks.",
+    "requiredTraits": {
+      "pressing": 78,
+      "possession": 80,
+      "verticality": 70,
+      "defensiveLineHeight": 75,
+      "widePlay": 76,
+      "buildUpPlay": 82,
+      "counterAttack": 62,
+      "defensiveCompactness": 76
+    },
+    "preferredArchetypes": [
+      "Hybrid Fullback",
+      "Inverted Playmaker",
+      "Deep-Lying Distributor",
+      "Defensive Ball-Winner"
+    ],
+    "riskFactors": ["Overloading one side", "Central progression if pivots marked"]
+  },
+  {
+    "coachId": "ancelotti",
+    "name": "Carlo Ancelotti",
+    "preferredFormations": ["4-3-3", "4-2-3-1", "4-4-2"],
+    "tacticalStyle": "Flexible structure prioritising transition quality and star-role optimisation.",
+    "requiredTraits": {
+      "pressing": 58,
+      "possession": 72,
+      "verticality": 75,
+      "defensiveLineHeight": 62,
+      "widePlay": 70,
+      "buildUpPlay": 68,
+      "counterAttack": 82,
+      "defensiveCompactness": 72
+    },
+    "preferredArchetypes": [
+      "Poacher",
+      "High-Volume Creator",
+      "Progressive Ball Carrier",
+      "Deep-Lying Distributor"
+    ],
+    "riskFactors": ["Mid-block spacing", "Pressing consistency"]
+  },
+  {
+    "coachId": "simeone",
+    "name": "Diego Simeone",
+    "preferredFormations": ["4-4-2", "5-3-2", "4-2-3-1"],
+    "tacticalStyle": "Low/mid block compactness, duels, and fast vertical transitions.",
+    "requiredTraits": {
+      "pressing": 72,
+      "possession": 48,
+      "verticality": 70,
+      "defensiveLineHeight": 42,
+      "widePlay": 58,
+      "buildUpPlay": 45,
+      "counterAttack": 88,
+      "defensiveCompactness": 92
+    },
+    "preferredArchetypes": [
+      "Defensive Ball-Winner",
+      "Ball-Playing Defender",
+      "Pressing Forward",
+      "Box-Crashing Midfielder"
+    ],
+    "riskFactors": ["Low chance-creation volume", "Breaking deep blocks"]
+  },
+  {
+    "coachId": "alonso",
+    "name": "Xabi Alonso",
+    "preferredFormations": ["3-4-3", "3-5-2", "4-2-3-1"],
+    "tacticalStyle": "Build-up through thirds, wing-back width, central overloads, fluid back three/four.",
+    "requiredTraits": {
+      "pressing": 70,
+      "possession": 78,
+      "verticality": 74,
+      "defensiveLineHeight": 68,
+      "widePlay": 82,
+      "buildUpPlay": 86,
+      "counterAttack": 72,
+      "defensiveCompactness": 74
+    },
+    "preferredArchetypes": [
+      "Ball-Playing Defender",
+      "Deep-Lying Distributor",
+      "Progressive Ball Carrier",
+      "Touchline Winger",
+      "Hybrid Fullback"
+    ],
+    "riskFactors": ["Wing-back workload", "Half-space exposure if overload fails"]
+  }
+]

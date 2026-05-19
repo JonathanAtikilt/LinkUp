@@ -1,0 +1,35 @@
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Python
+backend/.venv/
+**/__pycache__/
+*.pyc
+backend/.pytest_cache/
+
+# ML artifacts (regenerate with train_model)
+backend/models/*.joblib
+backend/models/metrics.json
+backend/data/processed_players.csv
+backend/data/player_photos_cache.json
+
+# Node
+**/node_modules/
+frontend/.next/
+mobile/.expo/
+mobile/dist/
+
+# Mobile
+mobile/stitch-assets/
+
+# Logs
+*.log

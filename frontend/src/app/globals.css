@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #06120b;
+  --card: rgba(10, 25, 17, 0.92);
+  --border: rgba(209, 250, 229, 0.18);
+  --accent: #42f56f;
+  --accent-dim: #15803d;
+  --gold: #f5c84c;
+  --chalk: #f7fee7;
+  --text: #f3f7f0;
+  --muted: #a8b7ac;
+}
+
+body {
+  background:
+    radial-gradient(circle at 50% 22rem, transparent 0 5.6rem, rgba(247, 254, 231, 0.08) 5.7rem 5.8rem, transparent 5.9rem),
+    linear-gradient(90deg, transparent 0 calc(50% - 1px), rgba(247, 254, 231, 0.08) calc(50% - 1px) calc(50% + 1px), transparent calc(50% + 1px)),
+    repeating-linear-gradient(90deg, rgba(17, 78, 47, 0.62) 0 72px, rgba(8, 47, 28, 0.72) 72px 144px),
+    linear-gradient(180deg, #07180e 0%, #040b07 100%);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+@layer components {
+  .card {
+    @apply rounded-lg border border-[var(--border)] bg-[var(--card)] p-6 shadow-lg shadow-black/30 backdrop-blur;
+  }
+  .btn-primary {
+    @apply rounded-lg border border-pitch-400/30 bg-pitch-600 px-4 py-2 font-medium text-white shadow-sm shadow-pitch-900/40 transition hover:bg-pitch-500;
+  }
+  .btn-secondary {
+    @apply rounded-lg border border-[var(--border)] bg-black/20 px-4 py-2 font-medium transition hover:border-pitch-500/60 hover:bg-white/5;
+  }
+  .input {
+    @apply w-full rounded-lg border border-[var(--border)] bg-[#07110c]/95 px-4 py-2 text-sm outline-none transition placeholder:text-[#708071] focus:border-pitch-400 focus:ring-2 focus:ring-pitch-500/20;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full border border-pitch-400/20 bg-pitch-600/15 px-3 py-1 text-xs font-medium text-pitch-100;
+  }
+  .score-meter {
+    @apply h-2 overflow-hidden rounded-full bg-[var(--border)];
+  }
+  .score-fill {
+    @apply h-full rounded-full bg-gradient-to-r from-pitch-700 via-pitch-500 to-[#f5c84c] transition-all duration-700;
+  }
+  .pitch-board {
+    background:
+      linear-gradient(90deg, transparent 0 calc(50% - 1px), rgba(247, 254, 231, 0.2) calc(50% - 1px) calc(50% + 1px), transparent calc(50% + 1px)),
+      radial-gradient(circle at center, transparent 0 5rem, rgba(247, 254, 231, 0.16) 5.05rem 5.15rem, transparent 5.2rem),
+      repeating-linear-gradient(90deg, rgba(20, 83, 45, 0.72) 0 62px, rgba(22, 101, 52, 0.54) 62px 124px);
+    @apply rounded-lg border border-[var(--border)] shadow-2xl shadow-black/40;
+  }
+  .chalk-line {
+    @apply border border-white/15;
+  }
+}
